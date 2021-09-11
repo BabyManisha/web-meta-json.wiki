@@ -1,4 +1,3 @@
-Welcome to the web-meta-json wiki!
 ## web-meta-json
 Package used to get the META data information of any given website(url) as JSON
 
